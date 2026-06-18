@@ -23,7 +23,7 @@ envelope.addEventListener("click", () => {
 });
 
 // Logic to move the NO btn
-
+/*
 noBtn.addEventListener("mouseover", () => {
     const min = 200;
     const max = 200;
@@ -37,7 +37,7 @@ noBtn.addEventListener("mouseover", () => {
     noBtn.style.transition = "transform 0.3s ease";
     noBtn.style.transform = `translate(${moveX}px, ${moveY}px)`;
 });
-
+*/
 // Logic to make YES btn grow whenever NO is pressed
 noBtn.addEventListener("click", () => {
     yesScale += 0.2;
